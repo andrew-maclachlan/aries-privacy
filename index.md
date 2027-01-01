@@ -1,12 +1,12 @@
-# Aries privacy policy
+# Astro Space Blast privacy policy
 
-Last updated: 31 December 2026
+Last updated: 1 January 2027
 
-Aries is a free iPhone game made by Andrew MacLachlan ("I", "me"), based in the United Kingdom. I am responsible for your data (the "controller"). Contact: maclachlan.andrew@gmail.com.
+Astro Space Blast is a free iPhone game made by Andrew MacLachlan ("I", "me"), based in the United Kingdom. I am responsible for your data (the "controller"). Contact: maclachlan.andrew@gmail.com.
 
 ## The short version
 
-- Aries only collects usage and crash data if you choose **Allow**.
+- Astro Space Blast only collects usage and crash data if you choose **Allow**.
 - The game works the same if you choose **No thanks**.
 - There are no ads, no purchases and no tracking across other apps or websites.
 - I do not ask for your name, email address or contacts.
@@ -18,7 +18,7 @@ If you choose Allow:
 - **IDs:** a random player ID and session ID, plus IDs that Google's Firebase software creates for your installation
 - **Game activity:** when you open the game, when a run starts and ends, your score, highest wave and upgrade levels
 - **Crash reports:** what the game was doing when it crashed
-- **Device details:** device model, iOS version, app version and approximate location (such as country or city) worked out from your IP address
+- **Device and app details:** device model, iOS version, app version, where the app was installed from (such as the App Store or TestFlight) and approximate location (such as country or city) worked out from your IP address
 
 Your player ID is random, but it is linked to your activity, so I treat this as personal data.
 
@@ -57,7 +57,7 @@ If you are unhappy, please tell me first. You can also complain to the [Informat
 
 ## Children
 
-Aries is not aimed at children under 13. If you believe a child has shared data, email me and I will delete it.
+Astro Space Blast is not aimed at children under 13. If you believe a child has shared data, email me and I will delete it.
 
 ## Changes
 
